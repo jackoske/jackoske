@@ -15,10 +15,6 @@ I build **model-agnostic AI harnesses**, intelligent customer support agents, an
   <img src="./assets/architecture.svg" alt="Conceptual agent harness: requests flow through orchestration to interchangeable model providers, tools and state, producing validated output." width="100%" />
 </p>
 
-- Provider-agnostic agent harnesses and orchestration
-- AI-powered customer support and automation
-- Structured outputs, agent evaluations and developer tooling
-
 <p align="center">
   <img src="./assets/terminal.svg" alt="Python, PydanticAI, MCP, Linux and Docker" width="100%" />
 </p>
