@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="88" viewBox="0 0 960 88" role="img" aria-labelledby="title">
+<title id="title">Toolbox: Python, PydanticAI, MCP, Linux, Docker</title>
+<rect x="1" y="1" width="958" height="86" rx="12" fill="#101915" stroke="#34483d" stroke-width="2"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+<text x="24" y="28" fill="#8fe0aa" font-size="14">$ cat toolbox.txt</text>
+<g fill="#e1ebe4" font-size="17">
+<text x="24" y="60">Python</text><text x="165" y="60">PydanticAI</text><text x="349" y="60">MCP</text><text x="450" y="60">Linux</text><text x="572" y="60">Docker</text>
+</g>
+<g fill="#4b8867"><circle cx="139" cy="54" r="3"/><circle cx="323" cy="54" r="3"/><circle cx="424" cy="54" r="3"/><circle cx="546" cy="54" r="3"/></g>
+<rect x="923" y="49" width="10" height="16" fill="#8fe0aa"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></rect>
+</g></svg>

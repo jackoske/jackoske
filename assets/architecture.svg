@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="342" viewBox="0 0 960 342" role="img" aria-labelledby="title desc">
+<title id="title">Model-agnostic agent harness</title><desc id="desc">Input enters an orchestration layer which can use model adapters, tools and state before returning validated output. Conceptual diagram.</desc>
+<rect x="1" y="1" width="958" height="340" rx="14" fill="#101915" stroke="#34483d" stroke-width="2"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+<text x="26" y="32" fill="#a5b8ac" font-size="12">SYSTEM DESIGN / CONCEPTUAL</text>
+<text x="26" y="56" fill="#eef5ef" font-size="21" font-weight="bold">Model-agnostic agent harness</text>
+<g fill="#172720" stroke="#4b8867" stroke-width="1.5">
+<rect x="25" y="125" width="148" height="80" rx="7"/>
+<rect x="226" y="106" width="220" height="119" rx="7" stroke="#8fe0aa" stroke-width="2"/>
+<rect x="517" y="78" width="203" height="58" rx="7"/>
+<rect x="517" y="145" width="203" height="58" rx="7"/>
+<rect x="517" y="212" width="203" height="58" rx="7"/>
+<rect x="776" y="125" width="159" height="80" rx="7"/>
+</g>
+<g fill="#eef5ef" font-size="16" font-weight="bold">
+<text x="99" y="158" text-anchor="middle">INPUT</text>
+<text x="336" y="139" text-anchor="middle" fill="#8fe0aa">AGENT HARNESS</text>
+<text x="533" y="101">MODEL ADAPTERS</text>
+<text x="533" y="168">TOOLS / MCP</text>
+<text x="533" y="235">STATE / CONTEXT</text>
+<text x="855" y="158" text-anchor="middle">OUTPUT</text>
+</g>
+<g font-size="12" fill="#a5b8ac">
+<text x="99" y="179" text-anchor="middle">User / event</text>
+<text x="336" y="165" text-anchor="middle">Orchestration</text>
+<text x="336" y="183" text-anchor="middle">Policy + validation</text>
+<text x="336" y="201" text-anchor="middle">PydanticAI</text>
+<text x="533" y="119">Interchangeable LLMs</text>
+<text x="533" y="186">External capabilities</text>
+<text x="533" y="253">Execution context</text>
+<text x="855" y="179" text-anchor="middle">Validated result</text>
+</g>
+<g stroke="#608c73" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M173 165H226m-7-5 7 5-7 5"/>
+<path d="M446 165H482V107H517M482 165V174H517M482 174V241H517" stroke-dasharray="4 5"/>
+<path d="M510 102l7 5-7 5M510 169l7 5-7 5M510 236l7 5-7 5"/>
+<path d="M336 225V291H855V205m-5 7 5-7 5 7"/>
+</g>
+<g fill="#a5edb8">
+<circle r="3.5"><animateMotion path="M173 165H226" dur="1.6s" repeatCount="indefinite"/></circle>
+<circle r="3.5"><animateMotion path="M446 165H482V107H517" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle r="3.5"><animateMotion path="M446 165H482V174H517" dur="2s" repeatCount="indefinite"/></circle>
+<circle r="3.5"><animateMotion path="M446 165H482V241H517" dur="2.8s" repeatCount="indefinite"/></circle>
+<circle r="3.5"><animateMotion path="M336 225V291H855V205" dur="5s" repeatCount="indefinite"/></circle>
+</g>
+<text x="26" y="319" fill="#a5b8ac" font-size="12">Interchangeable providers. Shared orchestration. Typed results.</text>
+</g></svg>

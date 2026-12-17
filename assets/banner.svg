@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
+  <title id="title">Jack — AI Engineer</title><desc id="desc">Retro terminal-inspired profile header with a blinking prompt and animated signal.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#283832" stroke-width="1"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#101915"/><stop offset="1" stop-color="#101915" stop-opacity=".12"/></linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="268" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="270" fill="#101915"/>
+    <rect x="510" y="42" width="450" height="228" fill="url(#grid)" opacity=".55"/>
+    <rect x="500" y="42" width="460" height="228" fill="url(#fade)"/>
+    <rect width="960" height="40" fill="#18231e"/>
+    <path d="M0 40H960" stroke="#34483d"/>
+    <circle cx="23" cy="20" r="4" fill="#77d69b"/><circle cx="38" cy="20" r="4" fill="#52665b"/><circle cx="53" cy="20" r="4" fill="#52665b"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <text x="74" y="25" font-size="12" fill="#a5b8ac">jack@berlin:~</text>
+      <text x="932" y="25" text-anchor="end" font-size="12" fill="#a5b8ac">PROFILE / 01</text>
+      <text x="43" y="82" font-size="15" fill="#8fe0aa">$ whoami</text>
+      <text x="40" y="151" font-size="66" letter-spacing="-4" font-weight="700" fill="#eef5ef">JACK<tspan fill="#8fe0aa">.</tspan></text>
+      <text x="43" y="184" font-size="23" fill="#d5e4d8">AI ENGINEER</text>
+      <text x="43" y="223" font-size="15" fill="#a5b8ac">Agent harnesses / production AI / automation</text>
+      <rect x="43" y="238" width="9" height="13" fill="#8fe0aa"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.48;.5;.98;1" dur="1.25s" repeatCount="indefinite"/></rect>
+      <text x="932" y="244" text-anchor="end" font-size="12" fill="#a5b8ac">BASED IN BERLIN, DE</text>
+    </g>
+    <g stroke="#4b8867" stroke-width="1.5" fill="none">
+      <path d="M650 85H706L751 135H815L858 85H917"/>
+      <path d="M650 186H706L751 135M815 135L858 186H917"/>
+      <circle cx="751" cy="135" r="20" stroke="#8fe0aa"/>
+      <circle cx="815" cy="135" r="12"/>
+    </g>
+    <g fill="#8fe0aa"><circle cx="650" cy="85" r="4"/><circle cx="650" cy="186" r="4"/><circle cx="917" cy="85" r="4"/><circle cx="917" cy="186" r="4"/><circle cx="751" cy="135" r="6"/>
+      <circle r="4"><animateMotion path="M650 85H706L751 135H815L858 186H917" dur="4s" repeatCount="indefinite"/></circle>
+      <circle r="3" opacity=".8"><animateMotion path="M650 186H706L751 135H815L858 85H917" dur="5s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="268" rx="14" fill="none" stroke="#34483d" stroke-width="2"/>
+</svg>
