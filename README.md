@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="./assets/goblin.gif" alt="A little green pixel-art goblin working at a terminal" width="112" />
+</p>
+
 <p align="center">
   <img src="./assets/banner.svg" alt="Jack — AI Engineer, Berlin" width="100%" />
 </p>
@@ -16,8 +21,4 @@ I build **model-agnostic AI harnesses**, intelligent customer support agents, an
 
 <p align="center">
   <img src="./assets/terminal.svg" alt="Python, PydanticAI, MCP, Linux and Docker" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/goblin.gif" alt="A little green pixel-art goblin working at a terminal" width="112" />
 </p>
